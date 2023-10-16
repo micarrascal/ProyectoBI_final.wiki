@@ -35,6 +35,8 @@ de planeación participativa para el desarrollo a nivel territorial.      
 
 (20%) Entendimiento y preparación de los datos. 
 
+Notebook:  [Proyecto_BI_Etapa_1_datos__.ipynb](https://github.com/micarrascal/ProyectoBI_final/blob/main/Proyecto_BI_Etapa_1_datos__.ipynb)
+
 Procesamiento de datos 
 
 Limpieza y Tokenización: 
