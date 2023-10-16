@@ -9,7 +9,7 @@ ODS, muchas entidades tienen como enfoque el seguimiento y la evaluación de las
 públicas y su impacto a nivel social. Este es el caso del Fondo de Poblaciones de las Naciones
 Unidas (UNFPAiii) que, junto con entidades públicas y haciendo uso de diferentes
 herramientas de participación ciudadana, busca identificar problemas y evaluar soluciones
-actuales, relacionando la información con los diferentes ODS. En este contexto, uno de los
+actuales, relacionando la información con los diferentes ODS. En este contexto, uno de los            
 procesos que requiere de un mayor esfuerzo es la clasificación de la información textual
 que es recopilada, ya que es una tarea que consume gran cantidad recursos y para la cual
 se requiere un experto. Es por esto que, en los últimos años, UNFPA ha venido trabajando,
@@ -23,4 +23,11 @@ automático, que permita relacionar de manera automática un texto según los OD
 igual que desarrollar una aplicación que facilite la interacción con el resultado de dicho
 modelo. El modelo podrá ser utilizado entonces para la interpretación y análisis de la
 información textual que es recopilada a través de diferentes fuentes por UNFPA en procesos
-de planeación participativa para el desarrollo a nivel territorial.
+de planeación participativa para el desarrollo a nivel territorial.            
+
+| Aspecto                                         | Descripción                                                                                                                                                                                                                                                                                                                                                         |
+|-------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Oportunidad/problema Negocio**                | En el proyecto asignado, se abordan los Objetivos de Desarrollo Sostenible (ODS) 6, 7 y 16, que se refieren a agua limpia y saneamiento, energía asequible y no contaminante, y paz, justicia e instituciones sólidas, respectivamente. La relevancia de estos ODS en el contexto de Colombia se relaciona con la mejora de la calidad de vida, la sostenibilidad ambiental y la promoción de la paz y la justicia en el país. |
+| **Enfoque analítico**                           | Para abordar la clasificación de textos relacionados con los ODS 6, 7 y 16, se propone utilizar técnicas de aprendizaje automático basadas en redes neuronales convolucionales (CNN) y modelos pre entrenados de procesamiento de lenguaje natural (NLP), como BERT. Estas técnicas permitirán la clasificación automatizada de textos en función de su relevancia para los ODS seleccionados.                                    |
+| **Organización y rol dentro de ella**           | La organización que se beneficia con esta oportunidad es el Fondo de Poblaciones de las Naciones Unidas (UNFPA). La implementación de este proyecto contribuirá a los esfuerzos de UNFPA para evaluar y comprender mejor la percepción de la población local sobre cuestiones relacionadas con los ODS 6, 7 y 16. Esto permitirá a UNFPA tomar decisiones más informadas y estratégicas en su trabajo.                       |
+| **Contacto con experto externo al proyecto**    | Se ha establecido contacto con los estudiantes del curso de estadística para colaborar en la Etapa 2 del proyecto. Los correos electrónicos de los estudiantes son ma.suarez2@uniandes.edu.co. La fecha de reunión con estos expertos externos está programada para el 12 de octubre y la comunicación se llevará a cabo a través de Zoom.                                                             |
