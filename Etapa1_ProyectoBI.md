@@ -125,6 +125,7 @@ Random Forest implementado por Isabel Carrascal
 
 Métricas: 
 
+
 Después de encontrar los hiperparametros más optimos: 
 
  
