@@ -207,5 +207,13 @@ La implementación de SVM podría ayudar significativamente a UNFPA en la clasif
 | Equipos de Investigación de la Universidad de los Andes | Colaborador    | Oportunidad para aplicar y evaluar estrategias de clasificación de textos en un escenario real, contribuyendo al avance de la investigación en NLP y aprendizaje automático. | Resultados insatisfactorios del modelo podrían afectar la reputación y la confianza en futuras colaboraciones entre la universidad y organizaciones externas.    |
 
 
+12%) Sustentación y evaluación del aporte individual 
+
+Para el archivo de predicción de los datos no etiquetados, se uitlizo una técnica de aprendizaje semi-supervisado. 
+
+Se hizo la exportación del archivo .csv y se adjunto en la carpeta del proyecto enviada 
+
+ 
+
 Video:
 https://drive.google.com/file/d/1Y2gbm5MYxXzLS3o9F4VnXMeJgpZxC0GS/view?usp=sharing
