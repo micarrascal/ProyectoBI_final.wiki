@@ -1,3 +1,8 @@
+
+### Grupo 38
+Isabel Carrascal
+Luimarco Carrascal
+
 ## Caso a trabajar
 La Organización de las Naciones Unidas (ONU) adopta, el 25 de septiembre del año 2015, la
 Agenda 2030i para el desarrollo sostenible, cuyo fin es reducir la pobreza, garantizar acceso
