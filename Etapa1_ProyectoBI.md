@@ -31,3 +31,7 @@ de planeación participativa para el desarrollo a nivel territorial.      
 | **Enfoque analítico**                           | Para abordar la clasificación de textos relacionados con los ODS 6, 7 y 16, se propone utilizar técnicas de aprendizaje automático basadas en redes neuronales convolucionales (CNN) y modelos pre entrenados de procesamiento de lenguaje natural (NLP), como BERT. Estas técnicas permitirán la clasificación automatizada de textos en función de su relevancia para los ODS seleccionados.                                    |
 | **Organización y rol dentro de ella**           | La organización que se beneficia con esta oportunidad es el Fondo de Poblaciones de las Naciones Unidas (UNFPA). La implementación de este proyecto contribuirá a los esfuerzos de UNFPA para evaluar y comprender mejor la percepción de la población local sobre cuestiones relacionadas con los ODS 6, 7 y 16. Esto permitirá a UNFPA tomar decisiones más informadas y estratégicas en su trabajo.                       |
 | **Contacto con experto externo al proyecto**    | Se ha establecido contacto con los estudiantes del curso de estadística para colaborar en la Etapa 2 del proyecto. Los correos electrónicos de los estudiantes son ma.suarez2@uniandes.edu.co. La fecha de reunión con estos expertos externos está programada para el 12 de octubre y la comunicación se llevará a cabo a través de Zoom.                                                             |
+
+
+Video:
+https://drive.google.com/file/d/1Y2gbm5MYxXzLS3o9F4VnXMeJgpZxC0GS/view?usp=sharing
