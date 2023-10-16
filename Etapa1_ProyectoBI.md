@@ -219,6 +219,51 @@ La implementación de SVM podría ayudar significativamente a UNFPA en la clasif
 | Equipos de Trabajo en ODS                            | Beneficiado     | Obtención de insights valiosos de las opiniones y feedback de los habitantes locales, enriqueciendo el entendimiento y la planificación en torno a los ODS.     | Dependencia excesiva en el modelo automatizado podría ignorar aspectos cualitativos críticos o insights que requieran una interpretación humana más profunda. |
 | Equipos de Investigación de la Universidad de los Andes | Colaborador    | Oportunidad para aplicar y evaluar estrategias de clasificación de textos en un escenario real, contribuyendo al avance de la investigación en NLP y aprendizaje automático. | Resultados insatisfactorios del modelo podrían afectar la reputación y la confianza en futuras colaboraciones entre la universidad y organizaciones externas.    |
 
+###  Trabajo en equipo  (8%)
+
+Líder de Proyecto (Luimarco Carrascal): 
+
+Planificación y Gestión del Proyecto: 
+
+Definir el alcance, los objetivos, los entregables y los plazos del proyecto. 
+
+Desarrollar y mantener un plan de proyecto detallado, incluyendo la asignación de recursos y el cronograma de actividades. 
+
+Comunicación y Colaboración: 
+
+Actuar como punto de contacto principal entre los stakeholders, los equipos de proyecto y los colaboradores externos. 
+
+Líder de Negocio (Luimarco Carrascal): 
+
+ 
+
+Recopilar y analizar los requerimientos de negocio relacionados con el modelo de clasificación y su aplicación en el apoyo a los ODS. 
+
+Trabajo en conjunto de la revisión y preparación de datos sea coherente con el negocio 
+
+Implementación de 1 algoritmo del modelo Naive Bayes 
+
+Revisión de resultados del modelo implementado 
+
+ 
+
+Líder de Datos (Isabel Carrascal): 
+
+Gestión y Preparación de Datos: 
+
+Supervisar la recolección, limpieza y transformación de los datos textuales que serán utilizados para entrenar y validar el modelo. 
+
+ 
+
+Líder de Analítica (Isabel Carrascal): 
+
+Desarrollo y Optimización de 2 algoritmos del modelo 
+
+Análisis de Resultados y Reporting de los algoritmos utilizados 
+
+Analizar y presentar los resultados obtenidos por el modelo, proporcionando insights y recomendaciones basadas en los datos. 
+
+ 
 
  ###  Sustentación y evaluación del aporte individual 12%)
 
