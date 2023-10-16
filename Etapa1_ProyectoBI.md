@@ -33,5 +33,48 @@ de planeación participativa para el desarrollo a nivel territorial.      
 | **Contacto con experto externo al proyecto**    | Se ha establecido contacto con los estudiantes del curso de estadística para colaborar en la Etapa 2 del proyecto. Los correos electrónicos de los estudiantes son ma.suarez2@uniandes.edu.co. La fecha de reunión con estos expertos externos está programada para el 12 de octubre y la comunicación se llevará a cabo a través de Zoom.                                                             |
 
 
+(20%) Entendimiento y preparación de los datos. 
+
+Procesamiento de datos 
+
+Limpieza y Tokenización: 
+
+Se eliminaron etiquetas  y caracteres especiales. 
+
+Se convirtió el texto a minúsculas y se tokenizó. 
+
+Se eliminaron las stopwords y los tokens repetidos. 
+
+Normalización y Conversión: 
+
+Se eliminaron caracteres no ASCII. 
+
+Se convirtieron números a su representación textual. 
+
+Se realizó una segunda ronda de eliminación de puntuación. 
+
+Stemming y Lemmatization: 
+
+Se aplicó stemming (reducción a la raíz) y lemmatization (reducción a la forma base) a los tokens utilizando las bibliotecas spaCy y NLTK. 
+
+ 
+
+Entrenamiento Word2Vec: 
+
+Se entrenó un modelo Word2Vec con los textos procesados para obtener representaciones vectoriales de las palabras. 
+
+Vectorización de Documentos: 
+
+Se creó una función para obtener un vector por documento, promediando los vectores de las palabras que lo componen. 
+
+Se aplicó la vectorización a cada documento en los dataframes. 
+
+Preparación de Datos para el Modelo: 
+
+Se estructuraron los datos en matrices de características (X) y etiquetas (y). 
+
+Se dividió el dataset en conjuntos de entrenamiento y prueba para evaluar posteriormente el desempeño del modelo. 
+
+
 Video:
 https://drive.google.com/file/d/1Y2gbm5MYxXzLS3o9F4VnXMeJgpZxC0GS/view?usp=sharing
