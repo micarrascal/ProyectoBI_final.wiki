@@ -119,6 +119,83 @@ Algoritmo 3
 SVM implementado por Isabel Carrascal 
 
  
+(15%) Resultados.  
+
+Random Forest implementado por Isabel Carrascal 
+
+Métricas: 
+
+Después de encontrar los hiperparametros más optimos: 
+
+ 
+
+ 
+
+Si se compara con el modelo anterior vemos que si bien en accuracy y recall, no es significativa, sin embargo al ser mayores se utilizó para evaluar los resultados: 
+
+Matriz de Confusión: 
+
+ 
+
+Métricas: 
+
+ 
+
+  
+
+Random Forest: 
+
+  
+
+Con una precisión y recall del 78%, Random Forest proporciona una clasificación bastante equilibrada entre los tres ODS. Sin embargo, el ODS 6 tiene la mayor precisión del 84%, lo que indica una buena capacidad para identificar correctamente este ODS en particular. 
+
+Esto sugiere que Random Forest podría ser una herramienta confiable para la clasificación inicial, pero podría necesitar refinamiento para mejorar la clasificación de los ODS 7 y 16. 
+
+Naive Bayes implementado por Luimarco Carrascal 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+  
+
+Naive Bayes tiene una precisión y recall general más baja del 67%. No obstante, tiene un recall alto del 88% para el ODS 16, lo que indica una buena sensibilidad hacia este objetivo, aunque la precisión es solo del 56%. 
+
+La baja precisión sugiere que Naive Bayes podría generar varios falsos positivos, lo que podría requerir una revisión manual adicional. Sin embargo, su alta sensibilidad hacia el ODS 16 podría ser útil en ciertos escenarios. 
+
+SVM (Support Vector Machine): 
+
+ 
+
+SVM (Support Vector Machine) 
+
+ 
+
+ 
+
+  
+
+SVM muestra el rendimiento más alto con una precisión y recall del 88%. Es especialmente robusto en la clasificación del ODS 6 con una precisión del 96%. 
+
+Este rendimiento sugiere que SVM podría ser el modelo más confiable para la clasificación automática de textos según los ODS, permitiendo una identificación precisa y una reducción en la necesidad de revisión manual. 
+
+Recomendaciones y Conclusiones: 
+
+  
+
+SVM parece ser el modelo más prometedor para este proyecto, con una alta precisión y recall en la clasificación de textos según los ODS. Podría ser la opción principal para implementar en el sistema de clasificación automática. 
+
+Random Forest también muestra un rendimiento decente y podría beneficiarse de una optimización adicional de hiperparámetros o de una revisión de los datos de entrada para mejorar su rendimiento, especialmente en los ODS 7 y 16. 
+
+Naive Bayes, aunque tiene un rendimiento inferior, podría ser útil en escenarios donde el recall es más crítico, especialmente para el ODS 16. Sin embargo, la baja precisión indica que podría no ser adecuado para una clasificación precisa sin revisión manual adicional. 
+
+La implementación de SVM podría ayudar significativamente a UNFPA en la clasificación automática de textos, facilitando la identificación de temas críticos relacionados con los ODS y permitiendo una evaluación más eficiente de las políticas públicas y las intervenciones relacionadas. 
 
  
 
