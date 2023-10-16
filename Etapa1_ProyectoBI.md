@@ -76,5 +76,51 @@ Se estructuraron los datos en matrices de características (X) y etiquetas (y).
 Se dividió el dataset en conjuntos de entrenamiento y prueba para evaluar posteriormente el desempeño del modelo. 
 
 
+(25%) Modelado y evaluación.  
+
+Algoritmo 1 
+
+RandomForest, implementado por Isabel Carrascal 
+
+ 
+
+Hiperparametros: 
+
+Se intentó utilizar GridSearchCV, pero el tiempo de ejecución era demasiado alto 
+
+ 
+
+Por lo que se utilizó un RnaodmizedSearchCV, lo que redujo considerablemente el tiempo de ejecución 
+
+ 
+
+Dio como resultados los hiperparametros más optimos: 
+
+{'n_estimators': 500, 'min_samples_split': 2, 'min_samples_leaf': 2, 'max_features': 'auto', 'max_depth': None} 
+
+ 
+
+Ejecución del RandomForestClassifier con los parametros por default  
+
+ 
+
+ 
+
+Algoritmo 2 
+
+Naive Bayes, implementado por Luimarco Carrascal 
+
+Hiperparametros: en este caso se hizo una prueba implementando el algoritmo con el hiperparametro más óptimo, y dio un resultado muy similar al de dejarlo por default.  
+
+ 
+
+Algoritmo 3 
+
+SVM implementado por Isabel Carrascal 
+
+ 
+
+ 
+
 Video:
 https://drive.google.com/file/d/1Y2gbm5MYxXzLS3o9F4VnXMeJgpZxC0GS/view?usp=sharing
