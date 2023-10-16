@@ -25,6 +25,9 @@ modelo. El modelo podrá ser utilizado entonces para la interpretación y análi
 información textual que es recopilada a través de diferentes fuentes por UNFPA en procesos
 de planeación participativa para el desarrollo a nivel territorial.            
 
+Documento del Proyecto: [Proyecto BI Etapa 1.pdf](https://github.com/micarrascal/ProyectoBI_final/blob/main/Proyecto%20BI%20Etapa%201.pdf)
+
+
 | Aspecto                                         | Descripción                                                                                                                                                                                                                                                                                                                                                         |
 |-------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | **Oportunidad/problema Negocio**                | En el proyecto asignado, se abordan los Objetivos de Desarrollo Sostenible (ODS) 6, 7 y 16, que se refieren a agua limpia y saneamiento, energía asequible y no contaminante, y paz, justicia e instituciones sólidas, respectivamente. La relevancia de estos ODS en el contexto de Colombia se relaciona con la mejora de la calidad de vida, la sostenibilidad ambiental y la promoción de la paz y la justicia en el país. |
