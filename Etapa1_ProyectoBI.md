@@ -30,9 +30,10 @@ modelo. El modelo podrá ser utilizado entonces para la interpretación y análi
 información textual que es recopilada a través de diferentes fuentes por UNFPA en procesos
 de planeación participativa para el desarrollo a nivel territorial.            
 
-Documento del Proyecto: [Proyecto BI Etapa 1.pdf](https://github.com/micarrascal/ProyectoBI_final/blob/main/Proyecto%20BI%20Etapa%201.pdf)
+### Documento del Proyecto: 
+[Proyecto BI Etapa 1.pdf](https://github.com/micarrascal/ProyectoBI_final/blob/main/Proyecto%20BI%20Etapa%201.pdf)
 
-
+### Entendimiento del negocio y enfoque analítico.   (10%)
 | Aspecto                                         | Descripción                                                                                                                                                                                                                                                                                                                                                         |
 |-------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | **Oportunidad/problema Negocio**                | En el proyecto asignado, se abordan los Objetivos de Desarrollo Sostenible (ODS) 6, 7 y 16, que se refieren a agua limpia y saneamiento, energía asequible y no contaminante, y paz, justicia e instituciones sólidas, respectivamente. La relevancia de estos ODS en el contexto de Colombia se relaciona con la mejora de la calidad de vida, la sostenibilidad ambiental y la promoción de la paz y la justicia en el país. |
@@ -41,7 +42,7 @@ Documento del Proyecto: [Proyecto BI Etapa 1.pdf](https://github.com/micarrascal
 | **Contacto con experto externo al proyecto**    | Se ha establecido contacto con los estudiantes del curso de estadística para colaborar en la Etapa 2 del proyecto. Los correos electrónicos de los estudiantes son ma.suarez2@uniandes.edu.co. La fecha de reunión con estos expertos externos está programada para el 12 de octubre y la comunicación se llevará a cabo a través de Zoom.                                                             |
 
 
-(20%) Entendimiento y preparación de los datos. 
+ ### Entendimiento y preparación de los datos. (20%)
 
 Notebook:  [Proyecto_BI_Etapa_1_datos__.ipynb](https://github.com/micarrascal/ProyectoBI_final/blob/main/Proyecto_BI_Etapa_1_datos__.ipynb)
 
@@ -86,7 +87,7 @@ Se estructuraron los datos en matrices de características (X) y etiquetas (y).
 Se dividió el dataset en conjuntos de entrenamiento y prueba para evaluar posteriormente el desempeño del modelo. 
 
 
-(25%) Modelado y evaluación.  
+### Modelado y evaluación.   (25%) 
 
 Algoritmo 1 
 
@@ -129,7 +130,7 @@ Algoritmo 3
 SVM implementado por Isabel Carrascal 
 
  
-(15%) Resultados.  
+### Resultados.  (15%) 
 
 Random Forest implementado por Isabel Carrascal 
 
@@ -208,6 +209,8 @@ Naive Bayes, aunque tiene un rendimiento inferior, podría ser útil en escenari
 
 La implementación de SVM podría ayudar significativamente a UNFPA en la clasificación automática de textos, facilitando la identificación de temas críticos relacionados con los ODS y permitiendo una evaluación más eficiente de las políticas públicas y las intervenciones relacionadas. 
 
+###  Mapa de actores relacionado con un producto de datos creado con el modelo analítico construido.  (10%)
+
 | Rol dentro de la Organización                        | Tipo de Actor | Beneficio                                                                                                                                                     | Riesgo                                                                                                                                        |
 |------------------------------------------------------|---------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------|
 | Dirección de Análisis de Políticas Públicas         | Usuario-Cliente | Acceso a un análisis automatizado y estructurado de la información textual, facilitando la evaluación de políticas públicas en relación con los ODS.         | Interpretación incorrecta de los resultados debido a una clasificación errónea, lo que podría llevar a decisiones políticas desinformadas.     |
@@ -217,7 +220,7 @@ La implementación de SVM podría ayudar significativamente a UNFPA en la clasif
 | Equipos de Investigación de la Universidad de los Andes | Colaborador    | Oportunidad para aplicar y evaluar estrategias de clasificación de textos en un escenario real, contribuyendo al avance de la investigación en NLP y aprendizaje automático. | Resultados insatisfactorios del modelo podrían afectar la reputación y la confianza en futuras colaboraciones entre la universidad y organizaciones externas.    |
 
 
-12%) Sustentación y evaluación del aporte individual 
+ ###  Sustentación y evaluación del aporte individual 12%)
 
 Para el archivo de predicción de los datos no etiquetados, se uitlizo una técnica de aprendizaje semi-supervisado. 
 
