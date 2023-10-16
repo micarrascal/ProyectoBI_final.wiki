@@ -212,7 +212,7 @@ La implementación de SVM podría ayudar significativamente a UNFPA en la clasif
 Para el archivo de predicción de los datos no etiquetados, se uitlizo una técnica de aprendizaje semi-supervisado. 
 
 Se hizo la exportación del archivo .csv y se adjunto en la carpeta del proyecto enviada 
-
+y se encuentra en el repositorio, el archivo se llama [SplitSemiEtiquetastest_cat_6716.csv](https://github.com/micarrascal/ProyectoBI_final/blob/main/SplitSemiEtiquetastest_cat_6716.csv)
  
 
 Video:
