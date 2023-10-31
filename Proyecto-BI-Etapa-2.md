@@ -24,3 +24,17 @@ Prueba con 1 solo texto:
 ![Screenshot 2023-10-31 at 6 42 45 PM](https://github.com/micarrascal/ProyectoBI_final/assets/47400746/15bf15d7-be5c-4ff3-9188-e8e40224f4d4)
 
 
+(18%) Resultados. 
+
+Video
+
+(10%) Trabajo en equipo
+
+ Líder de proyecto: Luimarco Carrascal
+ Ingeniero de datos: Luimarco Carrascal, responsable del pipeline y exportación del modelo
+ Ingeniero de software responsable del diseño de la aplicación y resultados: Isabel Carrascal, conexión de el modelo y el pipeline con la aplicación
+ Ingeniero de software responsable de desarrollar la aplicación final: Isabel Carrascal, desarrollo de aplicación web que permite al usuario predecir el ODS mediante el input del texto.
+
+(12%) Sustentación 
+
+Archivo csv que dió la predicción del archivo sin etiquetas:
