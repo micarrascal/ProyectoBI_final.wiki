@@ -1,10 +1,13 @@
 
 Proyecto BI Etapa 1
 
-(20%) Proceso de automatización del proceso de preparación de datos, construcción del
-modelo, persistencia del modelo y acceso por medio de API: Descripción del proceso e
-implementación realizados por el ingeniero de datos, acompañado del código. Debe utilizar
-pipelines para este proceso y un Framework para desarrollo de la API.
+### Proceso de automatización del proceso de preparación de datos:(20%)
+
+Herramientas usadas:
+Pipeline
+Flask
+Python
+Jupyter Notebook
 
 - Se creo el pipeline para la preparación y transformación de datos
 - Se eligió el modelo con mejores métricas que fue el SVM para hacer la exportación
