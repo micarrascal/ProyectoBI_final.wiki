@@ -17,6 +17,14 @@ Jupyter Notebook
 
 ### (40%) Desarrollo de la aplicación y justificación
 
+Front:
+
+https://github.com/micarrascal/ProyectoBI_final/blob/main/Etapa%202/proyectoetapa2%203/index.html
+
+Back: 
+
+https://github.com/micarrascal/ProyectoBI_final/blob/main/Etapa%202/proyectoetapa2%203/server.py
+
 Se hizo una aplicación web, en la que se recibe el input del texto y un archivo csv en caso de que sean muchos textos. En el primer caso, se retorna el valor del ODS hecho por el modelo, y en caso de que sea más de un texto, se exporta las predicciones en un archivo csv
 Vista Principal:
 
