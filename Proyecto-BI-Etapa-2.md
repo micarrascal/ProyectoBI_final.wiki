@@ -70,4 +70,6 @@ Mapa de actores actualizado:
 
 (12%) Sustentación 
 
-Archivo csv que dió la predicción del archivo sin etiquetas:
+Archivo csv que dió la predicción del archivo sin etiquetas que se pasó por la aplicación web:
+
+https://github.com/micarrascal/ProyectoBI_final/blob/main/prediction_results%20(14).csv
