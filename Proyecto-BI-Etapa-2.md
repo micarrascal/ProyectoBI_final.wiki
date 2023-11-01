@@ -15,7 +15,7 @@ Jupyter Notebook
 
 
 
-(40%) Desarrollo de la aplicación y justificación
+### (40%) Desarrollo de la aplicación y justificación
 
 Se hizo una aplicación web, en la que se recibe el input del texto y un archivo csv en caso de que sean muchos textos. En el primer caso, se retorna el valor del ODS hecho por el modelo, y en caso de que sea más de un texto, se exporta las predicciones en un archivo csv
 Vista Principal:
@@ -27,7 +27,7 @@ Prueba con 1 solo texto:
 ![Screenshot 2023-10-31 at 6 42 45 PM](https://github.com/micarrascal/ProyectoBI_final/assets/47400746/15bf15d7-be5c-4ff3-9188-e8e40224f4d4)
 
 
-(18%) Resultados. 
+### (18%) Resultados. 
 
 Video
 
