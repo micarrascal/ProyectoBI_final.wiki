@@ -45,6 +45,16 @@ Prueba con 1 solo texto:
 
 ![Screenshot 2023-10-31 at 6 42 45 PM](https://github.com/micarrascal/ProyectoBI_final/assets/47400746/15bf15d7-be5c-4ff3-9188-e8e40224f4d4)
 
+Para más de un texto:
+Se sube un archivo csv con los textos que se quieran a predecir, igualmente pasan por el mismo proceso de pipeline y se aplica el modelo, una vez están las predicciones se exporta en un csv:
+
+![Screenshot 2023-10-31 at 8 32 45 PM](https://github.com/micarrascal/ProyectoBI_final/assets/47400746/3361e14f-0dd7-408e-8efb-b7d5a0359fa5)
+
+Resultados del csv:
+
+![Screenshot 2023-10-31 at 8 35 44 PM](https://github.com/micarrascal/ProyectoBI_final/assets/47400746/fc5eaf76-4e41-4871-83b8-804d44a3ef4a)
+
+
 Mapa de actores actualizado: 
 ### (18%) Resultados. 
 
