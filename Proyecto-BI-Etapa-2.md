@@ -26,10 +26,11 @@ Prueba con 1 solo texto:
 
 ![Screenshot 2023-10-31 at 6 42 45 PM](https://github.com/micarrascal/ProyectoBI_final/assets/47400746/15bf15d7-be5c-4ff3-9188-e8e40224f4d4)
 
-
+Mapa de actores actualizado: 
 ### (18%) Resultados. 
 
-Video
+[Video
+](https://drive.google.com/file/d/1c6u094SNJdiYRcPR1qNq8XpVuW4W9Xet/view?usp=drive_link)
 
 (10%) Trabajo en equipo
 
